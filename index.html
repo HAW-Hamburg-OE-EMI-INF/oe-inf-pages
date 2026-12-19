@@ -1,8 +1,164 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><title>Start - Orientierungseinheit INF</title><link href="/favicon.ico" rel="icon" type="image/x-icon"><link rel="stylesheet" href="/_astro/Layout.DdttSPRM.css"><style>.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:first-child input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:first-child),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(2) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(2)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(3) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(3)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(4) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(4)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(5) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(5)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(6) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(6)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(7) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(7)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(8) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(8)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(9) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(9)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(10) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(10)){display:none}
-</style></head><body class="selection:bg-primary-200 selection:text-primary-900 flex min-h-screen flex-col bg-slate-50 text-slate-800 antialiased"><a class="text-primary-700 sr-only z-50 rounded-md bg-white px-4 py-2 font-semibold shadow-md focus:not-sr-only focus:fixed focus:top-3 focus:left-3" href="#main">Zum Inhalt springen</a><header class="sticky top-0 z-40 w-full border-b border-slate-200 bg-white"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="flex h-16 items-center"><a class="group flex items-center gap-3 rounded-md justify-start" href="/"><img alt="" class="h-9 w-9" decoding="async" height="343" src="/_astro/logo-oe.D8yeksrX.svg" width="355"><div class="flex flex-col"><span class="text-base leading-tight font-bold tracking-tight text-slate-900">Orientierungseinheit</span><span class="text-xs font-medium text-slate-500"> INF </span></div></a><!-- Desktop Navigation --><nav aria-label="Hauptnavigation" class="hidden items-center gap-1 pl-8 md:flex"><a aria-current="page" class="rounded-md px-3 py-2 font-medium text-sm bg-primary-50 text-primary-700 font-semibold" href="/">Start</a><a class="rounded-md px-3 py-2 font-medium text-sm hover:text-primary-700 text-slate-600 hover:bg-slate-50" href="/studiengang">Studiengänge</a><a class="rounded-md px-3 py-2 font-medium text-sm hover:text-primary-700 text-slate-600 hover:bg-slate-50" href="/faq">FAQ</a></nav><div class="flex grow items-center justify-end gap-2"><!-- Mobile Menu Toggle Button --><button aria-controls="mobile-menu" aria-expanded="false" aria-label="Menü öffnen" class="group inline-flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 md:hidden" id="mobile-menu-btn" type="button"><span class="relative h-6 w-6"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="absolute inset-0 h-6 w-6 transition-all duration-300 ease-in-out group-aria-expanded:scale-0 group-aria-expanded:rotate-90 group-aria-expanded:opacity-0">
+<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><title>Start - Orientierungseinheit INF</title><link href="/favicon.ico" rel="icon" type="image/x-icon"><style>:root {
+  color-scheme: light;
+  --md-primary: #3a5baa;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #dae2ff;
+  --md-on-primary-container: #1d4291;
+  --md-inverse-primary: #b2c5ff;
+  --md-primary-fixed: #dae2ff;
+  --md-primary-fixed-dim: #b2c5ff;
+  --md-on-primary-fixed: #001848;
+  --md-on-primary-fixed-variant: #1d4291;
+  --md-secondary: #585e71;
+  --md-on-secondary: #ffffff;
+  --md-secondary-container: #dce2f9;
+  --md-on-secondary-container: #404659;
+  --md-secondary-fixed: #dce2f9;
+  --md-secondary-fixed-dim: #c0c6dd;
+  --md-on-secondary-fixed: #151b2c;
+  --md-on-secondary-fixed-variant: #404659;
+  --md-tertiary: #735471;
+  --md-on-tertiary: #ffffff;
+  --md-tertiary-container: #fed7f9;
+  --md-on-tertiary-container: #5a3d59;
+  --md-tertiary-fixed: #fed7f9;
+  --md-tertiary-fixed-dim: #e1bbdc;
+  --md-on-tertiary-fixed: #2b122b;
+  --md-on-tertiary-fixed-variant: #5a3d59;
+  --md-error: #ba1a1a;
+  --md-on-error: #ffffff;
+  --md-error-container: #ffdad6;
+  --md-on-error-container: #93000a;
+  --md-background: #faf8ff;
+  --md-on-background: #1a1b21;
+  --md-surface: #faf8ff;
+  --md-on-surface: #1a1b21;
+  --md-surface-dim: #dad9e0;
+  --md-surface-bright: #faf8ff;
+  --md-surface-variant: #e1e2ec;
+  --md-on-surface-variant: #45464f;
+  --md-surface-container-lowest: #ffffff;
+  --md-surface-container-low: #f4f3fa;
+  --md-surface-container: #eeedf4;
+  --md-surface-container-high: #e8e7ef;
+  --md-surface-container-highest: #e3e2e9;
+  --md-inverse-surface: #2f3036;
+  --md-inverse-on-surface: #f1f0f7;
+  --md-outline: #757780;
+  --md-outline-variant: #c5c6d0;
+  --md-shadow: #000000;
+  --md-scrim: #000000;
+}
+
+.dark {
+  color-scheme: dark;
+  --md-primary: #b2c5ff;
+  --md-on-primary: #002b73;
+  --md-primary-container: #1d4291;
+  --md-on-primary-container: #dae2ff;
+  --md-inverse-primary: #3a5baa;
+  --md-primary-fixed: #dae2ff;
+  --md-primary-fixed-dim: #b2c5ff;
+  --md-on-primary-fixed: #001848;
+  --md-on-primary-fixed-variant: #1d4291;
+  --md-secondary: #c0c6dd;
+  --md-on-secondary: #2a3042;
+  --md-secondary-container: #404659;
+  --md-on-secondary-container: #dce2f9;
+  --md-secondary-fixed: #dce2f9;
+  --md-secondary-fixed-dim: #c0c6dd;
+  --md-on-secondary-fixed: #151b2c;
+  --md-on-secondary-fixed-variant: #404659;
+  --md-tertiary: #e1bbdc;
+  --md-on-tertiary: #422741;
+  --md-tertiary-container: #5a3d59;
+  --md-on-tertiary-container: #fed7f9;
+  --md-tertiary-fixed: #fed7f9;
+  --md-tertiary-fixed-dim: #e1bbdc;
+  --md-on-tertiary-fixed: #2b122b;
+  --md-on-tertiary-fixed-variant: #5a3d59;
+  --md-error: #ffb4ab;
+  --md-on-error: #690005;
+  --md-error-container: #93000a;
+  --md-on-error-container: #ffdad6;
+  --md-background: #121318;
+  --md-on-background: #e3e2e9;
+  --md-surface: #121318;
+  --md-on-surface: #e3e2e9;
+  --md-surface-dim: #121318;
+  --md-surface-bright: #38393f;
+  --md-surface-variant: #45464f;
+  --md-on-surface-variant: #c5c6d0;
+  --md-surface-container-lowest: #0d0e13;
+  --md-surface-container-low: #1a1b21;
+  --md-surface-container: #1e1f25;
+  --md-surface-container-high: #292a2f;
+  --md-surface-container-highest: #33343a;
+  --md-inverse-surface: #e3e2e9;
+  --md-inverse-on-surface: #2f3036;
+  --md-outline: #8f909a;
+  --md-outline-variant: #45464f;
+  --md-shadow: #000000;
+  --md-scrim: #000000;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    color-scheme: dark;
+  --md-primary: #b2c5ff;
+  --md-on-primary: #002b73;
+  --md-primary-container: #1d4291;
+  --md-on-primary-container: #dae2ff;
+  --md-inverse-primary: #3a5baa;
+  --md-primary-fixed: #dae2ff;
+  --md-primary-fixed-dim: #b2c5ff;
+  --md-on-primary-fixed: #001848;
+  --md-on-primary-fixed-variant: #1d4291;
+  --md-secondary: #c0c6dd;
+  --md-on-secondary: #2a3042;
+  --md-secondary-container: #404659;
+  --md-on-secondary-container: #dce2f9;
+  --md-secondary-fixed: #dce2f9;
+  --md-secondary-fixed-dim: #c0c6dd;
+  --md-on-secondary-fixed: #151b2c;
+  --md-on-secondary-fixed-variant: #404659;
+  --md-tertiary: #e1bbdc;
+  --md-on-tertiary: #422741;
+  --md-tertiary-container: #5a3d59;
+  --md-on-tertiary-container: #fed7f9;
+  --md-tertiary-fixed: #fed7f9;
+  --md-tertiary-fixed-dim: #e1bbdc;
+  --md-on-tertiary-fixed: #2b122b;
+  --md-on-tertiary-fixed-variant: #5a3d59;
+  --md-error: #ffb4ab;
+  --md-on-error: #690005;
+  --md-error-container: #93000a;
+  --md-on-error-container: #ffdad6;
+  --md-background: #121318;
+  --md-on-background: #e3e2e9;
+  --md-surface: #121318;
+  --md-on-surface: #e3e2e9;
+  --md-surface-dim: #121318;
+  --md-surface-bright: #38393f;
+  --md-surface-variant: #45464f;
+  --md-on-surface-variant: #c5c6d0;
+  --md-surface-container-lowest: #0d0e13;
+  --md-surface-container-low: #1a1b21;
+  --md-surface-container: #1e1f25;
+  --md-surface-container-high: #292a2f;
+  --md-surface-container-highest: #33343a;
+  --md-inverse-surface: #e3e2e9;
+  --md-inverse-on-surface: #2f3036;
+  --md-outline: #8f909a;
+  --md-outline-variant: #45464f;
+  --md-shadow: #000000;
+  --md-scrim: #000000;
+  }
+}</style><link rel="stylesheet" href="/_astro/Layout.DHnY4YmL.css"><style>.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:first-child input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:first-child),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(2) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(2)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(3) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(3)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(4) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(4)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(5) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(5)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(6) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(6)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(7) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(7)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(8) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(8)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(9) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(9)),.roadmap-picker[data-astro-cid-wmyvsuzk]:has(.roadmap-picker-option:nth-child(10) input:checked) .roadmap-picker-panel[data-astro-cid-wmyvsuzk]:not(:nth-child(10)){display:none}
+</style></head><body class="selection:bg-primary-container selection:text-on-primary-container bg-surface text-on-surface flex min-h-screen flex-col antialiased"><a class="text-primary bg-surface-container-high border-outline-variant sr-only z-50 rounded-md border px-4 py-2 font-semibold shadow-md focus:not-sr-only focus:fixed focus:top-3 focus:left-3" href="#main">Zum Inhalt springen</a><header class="border-outline-variant bg-surface-container-low sticky top-0 z-40 w-full border-b"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="flex h-16 items-center"><a class="group flex items-center gap-3 rounded-md justify-start" href="/"><img alt="" class="dark:bg-inverse-surface dark:rounded-full dark:p-0.5 h-9 w-9" decoding="async" height="343" src="/_astro/logo-oe.D8yeksrX.svg" width="355"><div class="flex flex-col"><span class="text-on-surface text-base leading-tight font-bold tracking-tight">Orientierungseinheit</span><span class="text-on-surface-variant text-xs font-medium"> INF </span></div></a><!-- Desktop Navigation --><nav aria-label="Hauptnavigation" class="hidden items-center gap-1 pl-8 md:flex"><a aria-current="page" class="rounded-md px-3 py-2 font-medium text-sm bg-primary-container text-on-primary-container font-semibold" href="/">Start</a><a class="rounded-md px-3 py-2 font-medium text-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" href="/studiengang">Studiengänge</a><a class="rounded-md px-3 py-2 font-medium text-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" href="/faq">FAQ</a></nav><div class="flex grow items-center justify-end gap-2"><!-- Mobile Menu Toggle Button --><button aria-controls="mobile-menu" aria-expanded="false" aria-label="Menü öffnen" class="group text-on-surface-variant hover:bg-surface-container-high inline-flex h-10 w-10 items-center justify-center rounded-lg md:hidden" id="mobile-menu-btn" type="button"><span class="relative h-6 w-6"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="absolute inset-0 h-6 w-6 transition-all duration-300 ease-in-out group-aria-expanded:scale-0 group-aria-expanded:rotate-90 group-aria-expanded:opacity-0">
   <path d="M4 6h16M4 12h16M4 18h16"></path>
 </svg><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="absolute inset-0 h-6 w-6 scale-0 -rotate-90 opacity-0 transition-all duration-300 ease-in-out group-aria-expanded:scale-100 group-aria-expanded:rotate-0 group-aria-expanded:opacity-100">
   <path d="M18 6L6 18M6 6l12 12"></path>
-</svg></span></button></div></div></div><nav aria-hidden="true" aria-label="Hauptnavigation" class="group/menu grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-in-out data-[open=true]:grid-rows-[1fr] md:hidden" data-open="false" id="mobile-menu" inert><div class="overflow-hidden border-t border-slate-200 bg-white"><div class="-translate-y-1 space-y-1 px-4 pt-2 pb-4 opacity-0 transition-all duration-300 ease-out group-data-[open=true]/menu:translate-y-0 group-data-[open=true]/menu:opacity-100"><a aria-current="page" class="rounded-md px-3 py-2 font-medium block text-base bg-primary-50 text-primary-700 font-semibold" href="/">Start</a><a class="rounded-md px-3 py-2 font-medium block text-base hover:text-primary-700 text-slate-600 hover:bg-slate-50" href="/studiengang">Studiengänge</a><a class="rounded-md px-3 py-2 font-medium block text-base hover:text-primary-700 text-slate-600 hover:bg-slate-50" href="/faq">FAQ</a></div></div></nav></header><script type="module">function e(){let e=document.querySelector(`#mobile-menu-btn`),t=document.querySelector(`#mobile-menu`);if(!e||!t)return;let n=()=>e.getAttribute(`aria-expanded`)===`true`,r=n=>{e.setAttribute(`aria-expanded`,n?`true`:`false`),e.setAttribute(`aria-label`,n?`Menü schließen`:`Menü öffnen`),t.setAttribute(`data-open`,n?`true`:`false`),t.setAttribute(`aria-hidden`,n?`false`:`true`),t.toggleAttribute(`inert`,!n)};e.addEventListener(`click`,()=>{r(!n())}),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&n()&&(r(!1),e.focus())})}e();</script><main class="flex flex-1 scroll-mt-16 flex-col" id="main" tabindex="-1"><section class="relative flex items-center justify-center overflow-hidden text-white min-h-105 bg-slate-900 md:min-h-120"><div class="absolute inset-0 z-0"><img src="/_astro/Campus-Berliner-Tor-2018.Ck38oa3A_TpUsz.webp" alt loading="eager" decoding="async" width="2000" height="1335" class="h-full w-full scale-105 object-cover opacity-35 brightness-75 filter"><div class="bg-primary-900/20 absolute inset-0"></div></div><div class="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center px-4 text-center sm:px-6 py-12"><div class="bg-primary-700 w-full rounded-2xl border border-white/15 px-6 py-5 text-white shadow-2xl backdrop-blur-md sm:py-6"><h1 class="text-3xl font-black tracking-tight text-white sm:text-4xl md:text-5xl mb-3">Orientierungseinheit</h1><p class="text-primary-100/90 mx-auto max-w-4xl text-sm font-medium sm:text-base md:text-lg mb-6">Herzlich willkommen an der HAW Hamburg zum Studienstart an der Fakultät</p><div class="mx-auto grid gap-3 text-left max-w-md grid-cols-1"><div class="bg-primary-800/80 border-primary-400/25 flex min-h-15 items-center gap-3 rounded-xl border p-3 shadow-xs backdrop-blur-xs sm:min-h-17 sm:p-3.5"><span class="bg-primary-500/50 border-primary-300/30 inline-flex shrink-0 items-center justify-center rounded-md border px-2.5 py-1 text-xs font-bold tracking-wider text-white">INF</span><span class="text-primary-50 text-xs leading-snug font-medium sm:text-sm">Informatik und Digitale Gesellschaft</span></div></div></div></div></section><div class="page-content mx-auto w-full max-w-6xl space-y-8 px-4 py-8 sm:px-6"><div class="rounded-2xl p-6 sm:p-8 bg-primary-700 text-white shadow-md"><div class="mb-4 flex items-center gap-3"><div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/15 text-white"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6">
+</svg></span></button></div></div></div><nav aria-hidden="true" aria-label="Hauptnavigation" class="group/menu grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-in-out data-[open=true]:grid-rows-[1fr] md:hidden" data-open="false" id="mobile-menu" inert><div class="border-outline-variant bg-surface-container-low overflow-hidden border-t"><div class="-translate-y-1 space-y-1 px-4 pt-2 pb-4 opacity-0 transition-all duration-300 ease-out group-data-[open=true]/menu:translate-y-0 group-data-[open=true]/menu:opacity-100"><a aria-current="page" class="rounded-md px-3 py-2 font-medium block text-base bg-primary-container text-on-primary-container font-semibold" href="/">Start</a><a class="rounded-md px-3 py-2 font-medium block text-base text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" href="/studiengang">Studiengänge</a><a class="rounded-md px-3 py-2 font-medium block text-base text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface" href="/faq">FAQ</a></div></div></nav></header><script type="module">function e(){let e=document.querySelector(`#mobile-menu-btn`),t=document.querySelector(`#mobile-menu`);if(!e||!t)return;let n=()=>e.getAttribute(`aria-expanded`)===`true`,r=n=>{e.setAttribute(`aria-expanded`,n?`true`:`false`),e.setAttribute(`aria-label`,n?`Menü schließen`:`Menü öffnen`),t.setAttribute(`data-open`,n?`true`:`false`),t.setAttribute(`aria-hidden`,n?`false`:`true`),t.toggleAttribute(`inert`,!n)};e.addEventListener(`click`,()=>{r(!n())}),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&n()&&(r(!1),e.focus())})}e();</script><main class="flex flex-1 scroll-mt-16 flex-col" id="main" tabindex="-1"><section class="text-on-primary dark:text-on-primary-container relative flex items-center justify-center overflow-hidden bg-scrim min-h-105 md:min-h-120"><div class="absolute inset-0 z-0"><img src="/_astro/Campus-Berliner-Tor-2018.Ck38oa3A_TpUsz.webp" alt loading="eager" decoding="async" width="2000" height="1335" class="h-full w-full scale-105 object-cover opacity-35 brightness-75 filter"><div class="bg-on-primary-fixed/40 absolute inset-0"></div></div><div class="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center px-4 text-center sm:px-6 py-12"><div class="bg-primary text-on-primary border-on-primary/15 dark:bg-primary-container dark:text-on-primary-container dark:border-on-primary-container/15 w-full rounded-2xl border px-6 py-5 shadow-2xl backdrop-blur-md sm:py-6"><h1 class="text-on-primary dark:text-on-primary-container text-3xl font-black tracking-tight sm:text-4xl md:text-5xl mb-3">Orientierungseinheit</h1><p class="text-on-primary/90 dark:text-on-primary-container/90 mx-auto max-w-4xl text-sm font-medium sm:text-base md:text-lg mb-6">Herzlich willkommen an der HAW Hamburg zum Studienstart an der Fakultät</p><div class="mx-auto grid gap-3 text-left max-w-md grid-cols-1"><div class="bg-on-primary-fixed/35 border-on-primary/20 dark:bg-surface-container-lowest/45 dark:border-on-primary-container/20 flex min-h-15 items-center gap-3 rounded-xl border p-3 shadow-xs backdrop-blur-xs sm:min-h-17 sm:p-3.5"><span class="bg-on-primary/15 border-on-primary/25 text-on-primary dark:bg-on-primary-container/15 dark:border-on-primary-container/25 dark:text-on-primary-container inline-flex shrink-0 items-center justify-center rounded-md border px-2.5 py-1 text-xs font-bold tracking-wider">INF</span><span class="text-on-primary dark:text-on-primary-container text-xs leading-snug font-medium sm:text-sm">Informatik und Digitale Gesellschaft</span></div></div></div></div></section><div class="page-content mx-auto w-full max-w-6xl space-y-8 px-4 py-8 sm:px-6"><div class="rounded-2xl p-6 sm:p-8 bg-primary text-on-primary dark:bg-primary-container dark:text-on-primary-container shadow-md"><div class="mb-4 flex items-center gap-3"><div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-on-primary/15 text-on-primary dark:bg-on-primary-container/15 dark:text-on-primary-container"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6">
   <path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-</svg></div><h2 class="text-2xl font-bold">Wichtige Informationen</h2></div><p class="text-primary-100 mb-6 text-base leading-relaxed sm:text-lg">Auf dieser Seite sind die Informationen für die Orientierungseinheit <strong>INF</strong>¹ kurz vor Semesterbeginn zu finden.</p><div class="space-y-4"><div class="bg-primary-900/85 border-primary-700/50 rounded-xl border p-5"><h3 class="text-primary-200 mb-3 text-sm font-semibold tracking-wider uppercase">¹ Studiengänge der Fakultät Informatik und Digitale Gesellschaft:</h3><div class="grid grid-cols-1 gap-2.5 text-sm sm:grid-cols-2 sm:text-base"><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-300 mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="leading-snug font-medium text-white">Angewandte Informatik<span class="text-primary-200 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-300 mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="leading-snug font-medium text-white">Informatik Technischer Systeme<span class="text-primary-200 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-300 mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="leading-snug font-medium text-white">European Computer Science<span class="text-primary-200 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-300 mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="leading-snug font-medium text-white">Wirtschaftsinformatik<span class="text-primary-200 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-300 mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="leading-snug font-medium text-white">Medieninformatik<span class="text-primary-200 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-300 mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="leading-snug font-medium text-white">Bibliotheks- und Informationsmanagement<span class="text-primary-200 ml-1 font-mono text-xs whitespace-nowrap">(B.A.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-300 mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="leading-snug font-medium text-white">Master Informatik<span class="text-primary-200 ml-1 font-mono text-xs whitespace-nowrap">(M.Sc.)</span></p></div></div></div></div></div><div class="rounded-2xl p-6 sm:p-8 bg-white border border-slate-200 shadow-xs text-slate-900 text-center"><div class="mx-auto flex max-w-2xl flex-col items-center gap-4"><p class="text-sm leading-relaxed text-slate-800 sm:text-base"><strong>Ein besonderer Dank an den Förderverein Elektrotechnik und Informatik der HAW Hamburg e.V. für die anhaltende finanzielle Unterstützung unserer OE.</strong></p><img src="/_astro/logo_FvEI_komplett.BVKGjKPm_ZUUHaV.svg" alt="Logo des Fördervereins Elektrotechnik und Informatik der HAW Hamburg e.V." loading="lazy" decoding="async" width="280" height="53" class="h-12 w-auto object-contain sm:h-14"></div></div></div></main><footer class="mt-auto border-t border-slate-200 bg-white py-8"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="flex flex-col items-center justify-between gap-4 text-sm text-slate-500 md:flex-row"><div class="flex flex-wrap items-center gap-2 text-center md:text-left"><span class="font-semibold text-slate-700">OE HAW Hamburg</span><span>&bull;</span><span>&copy; 2026 OE-INF</span></div><nav aria-label="Fußzeile" class="flex flex-wrap items-center justify-center gap-6"><a class="hover:text-primary-700" href="/impressum">Impressum</a><a class="hover:text-primary-700" href="/datenschutz">Datenschutzerklärung</a><a class="hover:text-primary-700" href="https://www.instagram.com/oe_emi_inf" rel="noopener noreferrer" target="_blank">Instagram</a></nav></div></div></footer></body></html>
+</svg></div><h2 class="text-2xl font-bold">Wichtige Informationen</h2></div><p class="text-on-primary/90 dark:text-on-primary-container/90 mb-6 text-base leading-relaxed sm:text-lg">Auf dieser Seite sind die Informationen für die Orientierungseinheit <strong>INF</strong>¹ kurz vor Semesterbeginn zu finden.</p><div class="space-y-4"><div class="bg-on-primary-fixed/35 border-on-primary/20 dark:bg-surface-container-lowest/50 dark:border-on-primary-container/20 rounded-xl border p-5"><h3 class="text-on-primary/80 dark:text-on-primary-container/80 mb-3 text-sm font-semibold tracking-wider uppercase">¹ Studiengänge der Fakultät Informatik und Digitale Gesellschaft:</h3><div class="grid grid-cols-1 gap-2.5 text-sm sm:grid-cols-2 sm:text-base"><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-fixed-dim mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="text-on-primary dark:text-on-primary-container leading-snug font-medium">Angewandte Informatik<span class="text-on-primary/80 dark:text-on-primary-container/80 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-fixed-dim mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="text-on-primary dark:text-on-primary-container leading-snug font-medium">Informatik Technischer Systeme<span class="text-on-primary/80 dark:text-on-primary-container/80 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-fixed-dim mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="text-on-primary dark:text-on-primary-container leading-snug font-medium">European Computer Science<span class="text-on-primary/80 dark:text-on-primary-container/80 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-fixed-dim mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="text-on-primary dark:text-on-primary-container leading-snug font-medium">Wirtschaftsinformatik<span class="text-on-primary/80 dark:text-on-primary-container/80 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-fixed-dim mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="text-on-primary dark:text-on-primary-container leading-snug font-medium">Medieninformatik<span class="text-on-primary/80 dark:text-on-primary-container/80 ml-1 font-mono text-xs whitespace-nowrap">(B.Sc.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-fixed-dim mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="text-on-primary dark:text-on-primary-container leading-snug font-medium">Bibliotheks- und Informationsmanagement<span class="text-on-primary/80 dark:text-on-primary-container/80 ml-1 font-mono text-xs whitespace-nowrap">(B.A.)</span></p></div><div class="flex items-start gap-2"><span aria-hidden="true" class="bg-primary-fixed-dim mt-2 h-2 w-2 shrink-0 rounded-full"></span><p class="text-on-primary dark:text-on-primary-container leading-snug font-medium">Master Informatik<span class="text-on-primary/80 dark:text-on-primary-container/80 ml-1 font-mono text-xs whitespace-nowrap">(M.Sc.)</span></p></div></div></div></div></div><div class="rounded-2xl p-6 sm:p-8 bg-surface-container-low border border-outline-variant shadow-xs text-on-surface text-center"><div class="mx-auto flex max-w-2xl flex-col items-center gap-4"><p class="text-on-surface text-sm leading-relaxed sm:text-base"><strong>Ein besonderer Dank an den Förderverein Elektrotechnik und Informatik der HAW Hamburg e.V. für die anhaltende finanzielle Unterstützung unserer OE.</strong></p><div class="dark:bg-inverse-surface dark:rounded-xl dark:px-4 dark:py-2.5"><img src="/_astro/logo_FvEI_komplett.BVKGjKPm_ZUUHaV.svg" alt="Logo des Fördervereins Elektrotechnik und Informatik der HAW Hamburg e.V." loading="lazy" decoding="async" width="280" height="53" class="h-12 w-auto object-contain sm:h-14"></div></div></div></div></main><footer class="border-outline-variant bg-surface-container-low mt-auto border-t py-8"><div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div class="text-on-surface-variant flex flex-col items-center justify-between gap-4 text-sm md:flex-row"><div class="flex flex-wrap items-center gap-2 text-center md:text-left"><span class="text-on-surface font-semibold">OE HAW Hamburg</span><span>&bull;</span><span>&copy; 2026 OE-INF</span></div><nav aria-label="Fußzeile" class="flex flex-wrap items-center justify-center gap-6"><a class="text-on-surface-variant hover:text-primary transition-colors" href="/impressum">Impressum</a><a class="text-on-surface-variant hover:text-primary transition-colors" href="/datenschutz">Datenschutzerklärung</a><a class="text-on-surface-variant hover:text-primary transition-colors" href="https://www.instagram.com/oe_emi_inf" rel="noopener noreferrer" target="_blank">Instagram</a></nav></div></div></footer></body></html>
